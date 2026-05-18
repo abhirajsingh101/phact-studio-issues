@@ -1,0 +1,76 @@
+name: Bug report
+description: Report something that is broken or behaving incorrectly.
+title: "[Bug]: "
+labels:
+  - bug
+  - needs-triage
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a problem. Do not include proprietary datasets, credentials, access tokens, patient data, unpublished research data, or other sensitive information.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: What is broken?
+      placeholder: Short description of the issue.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: List the exact steps that trigger the issue.
+      placeholder: |
+        1. Go to ...
+        2. Click ...
+        3. Upload/select ...
+        4. See ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What did you expect Phact Studio to do?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: What happened instead?
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Page or workflow
+      description: Which page or workflow were you using?
+      placeholder: Sessions, imports, datasets, analysis view, etc.
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and version
+      placeholder: Chrome 124, Safari 17, Firefox 125, etc.
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+      placeholder: macOS, Windows, Linux, iOS, Android
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Screenshots or recordings
+      description: Attach screenshots or recordings only if they do not reveal sensitive data.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Safety checks
+      options:
+        - label: I have not included credentials, access tokens, private dataset contents, patient data, or other sensitive information.
+          required: true
+        - label: I searched existing issues before opening this report.
+          required: true
+

@@ -1,0 +1,61 @@
+name: Performance problem
+description: Report slow pages, timeouts, hangs, or large-file performance issues.
+title: "[Performance]: "
+labels:
+  - performance
+  - needs-triage
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: What felt slow, stuck, or unresponsive?
+    validations:
+      required: true
+  - type: textarea
+    id: workflow
+    attributes:
+      label: Workflow
+      description: What were you doing when the performance problem happened?
+    validations:
+      required: true
+  - type: input
+    id: data_size
+    attributes:
+      label: Dataset or session size
+      placeholder: 500 MB CSV, 4 GB HDF5, 120 recordings, etc.
+  - type: input
+    id: duration
+    attributes:
+      label: How long did it take?
+      placeholder: 30 seconds, 5 minutes, never completed, etc.
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: Frequency
+      options:
+        - Every time
+        - Often
+        - Sometimes
+        - Once
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and version
+      placeholder: Chrome 124, Safari 17, Firefox 125, etc.
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+      placeholder: macOS, Windows, Linux, iOS, Android
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Safety checks
+      options:
+        - label: I have not included credentials, access tokens, private dataset contents, patient data, or other sensitive information.
+          required: true
+

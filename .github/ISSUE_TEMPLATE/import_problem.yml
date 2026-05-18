@@ -1,0 +1,80 @@
+name: Dataset import problem
+description: Report an issue with uploading, parsing, or processing scientific datasets.
+title: "[Import]: "
+labels:
+  - import
+  - needs-triage
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for CSV, HDF5, MATLAB, C3D, ROS bag, MCAP, or other dataset import problems. Do not attach proprietary or sensitive datasets.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: What import problem did you hit?
+    validations:
+      required: true
+  - type: dropdown
+    id: format
+    attributes:
+      label: Dataset format
+      options:
+        - CSV
+        - HDF5
+        - MATLAB
+        - C3D
+        - ROS bag
+        - MCAP
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: size
+    attributes:
+      label: Approximate file size
+      placeholder: 25 MB, 2.4 GB, etc.
+  - type: textarea
+    id: structure
+    attributes:
+      label: Dataset structure
+      description: Describe the dataset shape, columns, groups, channels, or hierarchy without sharing sensitive data.
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open ...
+        2. Start import ...
+        3. Select file type ...
+        4. Import fails at ...
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: Error message or status
+      description: Paste the visible error message or status text if available.
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What result did you expect after import?
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and version
+      placeholder: Chrome 124, Safari 17, Firefox 125, etc.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Safety checks
+      options:
+        - label: I have not attached proprietary datasets, credentials, access tokens, patient data, or other sensitive information.
+          required: true
+        - label: I can provide a sanitized sample privately if the team requests it.
+          required: false
+
